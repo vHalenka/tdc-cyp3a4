@@ -12,6 +12,7 @@ Use a clean Python 3.13 environment. PyTDC is installed separately because its p
 python -m pip install -r admet_benchmark/requirements.txt
 python -m pip install --no-deps PyTDC==1.1.15
 python admet_benchmark/evaluate_gpu.py --datasets cyp3a4_substrate_carbonmangels --predictions results
+python admet_benchmark/check_scores.py
 ```
 
 ## Repeat the experiment
