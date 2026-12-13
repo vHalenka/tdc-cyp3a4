@@ -38,4 +38,4 @@ python admet_benchmark/evaluate_gpu.py --datasets cyp3a4_substrate_carbonmangels
 python admet_benchmark/run.py --datasets cyp3a4_substrate_carbonmangels --models rf xgb lgbm --output controls
 ```
 
-The TMU implementation derives from [CAIR TMU](https://github.com/cair/tmu). The training runtime is pending release. The archived scores can be verified independently of the runtime.
+The TMU implementation derives from [CAIR TMU](https://github.com/cair/tmu). The [reduced runtime](runtime) includes the [original MIT license](runtime/LICENSE). The classifier source matches the study snapshot. A local CPU smoke test passed. The packaged CUDA training path has not been retested on an H100. The archived scores can be verified independently of the runtime.

@@ -1,0 +1,3 @@
+recursive-include tmu/clause_bank/cuda *.cu *.cuh
+recursive-include tmu/lib *.h *.c
+include tmu/logging_example.json
