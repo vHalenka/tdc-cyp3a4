@@ -1,0 +1,11 @@
+__pycache__/
+*.so
+*.egg-info/
+build/
+input/
+controls/
+repeat/
+admet_benchmark/data/
+.venv/
+.DS_Store
+*.o
